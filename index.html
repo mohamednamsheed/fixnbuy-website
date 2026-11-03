@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>FIXNBUY — Fix it. Buy it. Done. | Home Services Made Simple</title>
+  <meta name="description" content="FIXNBUY aims to make everyday home service needs simpler — starting with electrical, plumbing and household maintenance, with future expansion into home products.">
+  <meta name="theme-color" content="#0B0F0D">
+  <link rel="icon" type="image/png" href="assets/images/fixnbuy-logo.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ===== HEADER (same on every page) ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" aria-label="FIXNBUY — home">
+        <img src="assets/images/fixnbuy-logo.png" width="58" height="58" alt="FIXNBUY logo — Fix it. Buy it. Done.">
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+      <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" aria-current="page">Home</a></li>
+          <li><a href="pages/services.html">Services</a></li>
+          <li><a href="pages/how-it-works.html">How It Works</a></li>
+          <li><a href="pages/about.html">About Us</a></li>
+          <li><a href="pages/future-products.html">Future Products</a></li>
+          <li><a href="pages/contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ===== 1. HERO ===== -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <span class="eyebrow">Home services · Made simple</span>
+          <h1 id="hero-title">Home Problems? <span class="accent">Let's Make Things Simple.</span></h1>
+          <p class="hero-lead">From electrical issues to plumbing problems, FIXNBUY aims to make everyday home service needs simpler through a convenient, customer-focused experience.</p>
+          <div class="hero-actions">
+            <!-- Primary CTA goes to the Services page until WhatsApp is configured (see js/config.js). -->
+            <a class="btn btn-primary" href="pages/services.html">Get Started</a>
+            <a class="link-arrow" href="#current-services">Explore Our Services</a>
+          </div>
+          <p class="hero-note">FIXNBUY is at an early stage. Online service requests are not open yet — explore how the service is planned to work.</p>
+        </div>
+
+        <!-- 3D-inspired isometric house (inline SVG, lightweight, no image dependency) -->
+        <div class="hero-visual" aria-hidden="false">
+          <svg class="house-svg" viewBox="0 0 520 450" role="img" aria-label="Illustration of a modern house with electrical wiring and plumbing" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="gLeft" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#1c2a23"/><stop offset="1" stop-color="#0d1511"/>
+              </linearGradient>
+              <linearGradient id="gRight" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#0d6b4f"/><stop offset="1" stop-color="#063B2E"/>
+              </linearGradient>
+              <linearGradient id="gRoof" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#39D353"/><stop offset="1" stop-color="#16A34A"/>
+              </linearGradient>
+              <linearGradient id="gSlab" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0" stop-color="#0f1a15"/><stop offset="1" stop-color="#151C18"/>
+              </linearGradient>
+              <linearGradient id="gWin" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#b9ffc6"/><stop offset="1" stop-color="#39D353"/>
+              </linearGradient>
+              <radialGradient id="gGlow" cx="50%" cy="50%" r="50%">
+                <stop offset="0" stop-color="#39D353" stop-opacity=".35"/><stop offset="1" stop-color="#39D353" stop-opacity="0"/>
+              </radialGradient>
+            </defs>
+
+            <!-- soft ground glow -->
+            <ellipse cx="260" cy="395" rx="230" ry="46" fill="url(#gGlow)"/>
+
+            <g class="house-group">
+              <!-- ground platform -->
+              <polygon points="260,246 56,342 260,438 464,342" fill="#1c2a23"/>
+              <polygon points="56,342 260,438 260,454 56,358" fill="#0b0f0d"/>
+              <polygon points="260,438 464,342 464,358 260,454" fill="#151C18"/>
+              <polygon points="260,246 56,342 260,438 464,342" fill="none" stroke="#39D353" stroke-opacity=".35" stroke-width="1.5"/>
+
+              <!-- underground pipe on the platform edge (water flow) -->
+              <path d="M96 352 L260 429 L424 352" fill="none" stroke="#0b0f0d" stroke-width="9" stroke-linecap="round"/>
+              <path class="pipe-flow" d="M96 352 L260 429 L424 352" fill="none" stroke="#39D353" stroke-width="3.5" stroke-linecap="round"/>
+
+              <!-- house body: left wall, right wall -->
+              <polygon points="120,300 260,370 260,260 120,190" fill="url(#gLeft)"/>
+              <polygon points="260,370 400,300 400,190 260,260" fill="url(#gRight)"/>
+
+              <!-- roof slab -->
+              <polygon points="104,186 260,264 260,278 104,200" fill="#0b0f0d"/>
+              <polygon points="260,264 416,186 416,200 260,278" fill="#151C18"/>
+              <polygon points="104,186 260,264 416,186 260,108" fill="url(#gRoof)"/>
+              <polygon points="104,186 260,264 416,186 260,108" fill="none" stroke="#b9ffc6" stroke-opacity=".5" stroke-width="1"/>
+
+              <!-- upper volume on roof -->
+              <polygon points="205,170 260,197.5 260,150 205,122.5" fill="#1c2a23"/>
+              <polygon points="260,197.5 315,170 315,122.5 260,150" fill="#0d6b4f"/>
+              <polygon points="205,122.5 260,150 315,122.5 260,95" fill="#2d4a3b"/>
+
+              <!-- left wall window (glow) -->
+              <polygon class="window-glow" points="150,235 215,267.5 215,317.5 150,285" fill="url(#gWin)"/>
+              <polygon points="150,235 215,267.5 215,317.5 150,285" fill="none" stroke="#0b0f0d" stroke-width="3"/>
+              <line x1="182.5" y1="251" x2="182.5" y2="301" stroke="#0b0f0d" stroke-width="2.5"/>
+
+              <!-- right wall door + window -->
+              <polygon points="275,362.5 305,347.5 305,277.5 275,292.5" fill="#0b0f0d"/>
+              <polygon points="279,358 301,347 301,281 279,292" fill="#151C18" stroke="#39D353" stroke-opacity=".6" stroke-width="1"/>
+              <circle cx="297" cy="318" r="2" fill="#39D353"/>
+              <polygon class="window-glow" points="325,257.5 385,227.5 385,277.5 325,307.5" fill="url(#gWin)"/>
+              <polygon points="325,257.5 385,227.5 385,277.5 325,307.5" fill="none" stroke="#0b0f0d" stroke-width="3"/>
+              <line x1="355" y1="242.5" x2="355" y2="292.5" stroke="#0b0f0d" stroke-width="2.5"/>
+
+              <!-- electrical wiring with travelling spark (left wall) -->
+              <path d="M126 292 L126 215 L150 227" fill="none" stroke="#39D353" stroke-width="2" stroke-opacity=".4" stroke-linecap="round" stroke-linejoin="round"/>
+              <path class="spark-line" d="M126 292 L126 215 L150 227" fill="none" stroke="#e8ffe9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <!-- switch plate -->
+              <polygon points="226,300 240,307 240,327 226,320" fill="#e9f4ec"/>
+              <polygon points="230,305 236,308 236,316 230,313" fill="#16A34A"/>
+            </g>
+          </svg>
+
+          <!-- floating service icons -->
+          <div class="float-badge fb-electric" title="Electrical">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          </div>
+          <div class="float-badge fb-water" title="Plumbing">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.7l5.66 5.65a8 8 0 1 1-11.32 0z"/></svg>
+          </div>
+          <div class="float-badge fb-repair" title="Home repair">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 2. WHAT IS FIXNBUY? ===== -->
+    <section class="section" id="what-is-fixnbuy" aria-labelledby="what-title">
+      <div class="container split">
+        <div class="reveal">
+          <div class="logo-panel">
+            <img src="assets/images/fixnbuy-logo.png" width="1254" height="1254" loading="lazy" alt="FIXNBUY logo: a repair-tool and shopping-cart symbol with the tagline Fix it. Buy it. Done.">
+          </div>
+        </div>
+        <div class="reveal" data-delay="1">
+          <span class="eyebrow">What is FIXNBUY?</span>
+          <h2 id="what-title">Fix first. Buy next. Done.</h2>
+          <p>FIXNBUY is a home-service-focused concept designed to make everyday household assistance simpler and more accessible. The initial focus is electrical, plumbing and supported home maintenance needs.</p>
+          <p>The name says it all: <strong>FIX</strong> is what we are starting with, and <strong>BUY</strong> is where we plan to grow.</p>
+          <ul class="check-list">
+            <li><strong>Fix — now:</strong> home service assistance for electrical, plumbing and household maintenance needs.</li>
+            <li><strong>Buy — in the future:</strong> electrical supplies, plumbing products and everyday household essentials.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 3. OUR CURRENT SERVICES ===== -->
+    <section class="section section-soft" id="current-services" aria-labelledby="services-title">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="eyebrow">Our current services</span>
+          <h2 id="services-title">Where we are starting</h2>
+          <p>Our current focus is home services. These are the areas FIXNBUY is beginning with.</p>
+        </div>
+        <div class="grid grid-3">
+          <article class="card service-card reveal">
+            <div class="icon-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
+            <h3>Electrical Services</h3>
+            <p>Help with everyday household electrical needs, such as switch problems and lighting issues.</p>
+            <a class="link-arrow" href="pages/services.html#electrical">See electrical details</a>
+          </article>
+          <article class="card service-card reveal" data-delay="1">
+            <div class="icon-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.7l5.66 5.65a8 8 0 1 1-11.32 0z"/></svg></div>
+            <h3>Plumbing Services</h3>
+            <p>Help with common household plumbing needs, such as leaking taps, water-flow issues and pipe-related problems.</p>
+            <a class="link-arrow" href="pages/services.html#plumbing">See plumbing details</a>
+          </article>
+          <article class="card service-card reveal" data-delay="2">
+            <div class="icon-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg></div>
+            <h3>Home Maintenance</h3>
+            <p>Other household maintenance assistance, offered only where the service is actually supported.</p>
+            <a class="link-arrow" href="pages/services.html#maintenance">See maintenance details</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 4. HOW IT WORKS ===== -->
+    <section class="section section-dark" id="how-it-works" aria-labelledby="how-title">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="eyebrow">How it works</span>
+          <h2 id="how-title">Three simple steps</h2>
+          <p>This is the planned customer journey. WhatsApp-based communication is intended for the future and is not connected yet.</p>
+        </div>
+        <ol class="steps" style="list-style:none;margin:0;padding:0;">
+          <li class="step reveal">
+            <div class="step-num">1</div>
+            <div class="step-body">
+              <h3>Discover FIXNBUY</h3>
+              <p>Visit the website, understand the service concept and identify the type of household issue you have.</p>
+            </div>
+          </li>
+          <li class="step reveal" data-delay="1">
+            <div class="step-num">2</div>
+            <div class="step-body">
+              <h3>Describe the problem</h3>
+              <p>Planned: continue through WhatsApp and describe the issue using text or voice messages.</p>
+              <span class="step-status">Coming with WhatsApp integration</span>
+            </div>
+          </li>
+          <li class="step reveal" data-delay="2">
+            <div class="step-num">3</div>
+            <div class="step-body">
+              <h3>Follow the service process</h3>
+              <p>Planned: an automated WhatsApp conversation will guide you through the next steps.</p>
+              <span class="step-status">Coming with WhatsApp integration</span>
+            </div>
+          </li>
+        </ol>
+        <p class="center" style="text-align:center;margin-top:36px;"><a class="btn btn-outline" href="pages/how-it-works.html">Read the full process</a></p>
+      </div>
+    </section>
+
+    <!-- ===== 5. WHY FIXNBUY? ===== -->
+    <section class="section" id="why-fixnbuy" aria-labelledby="why-title">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="eyebrow">Why FIXNBUY?</span>
+          <h2 id="why-title">Built around everyday home needs</h2>
+        </div>
+        <div class="grid grid-3">
+          <div class="card feature reveal">
+            <h3>Simple to understand</h3>
+            <p>Clear information about what we do now and what we plan to do next — no confusing jargon.</p>
+          </div>
+          <div class="card feature reveal" data-delay="1">
+            <h3>Convenient by design</h3>
+            <p>The planned approach uses familiar WhatsApp-style conversations, so describing a problem feels natural.</p>
+          </div>
+          <div class="card feature reveal" data-delay="2">
+            <h3>Customer-focused</h3>
+            <p>Our goal is a straightforward, customer-focused experience for everyday household issues.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 6. FUTURE HOME PRODUCTS ===== -->
+    <section class="section section-soft" id="future-products" aria-labelledby="future-title">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="pill pill-future">Coming in the future</span>
+          <h2 id="future-title" style="margin-top:16px;">Future home products</h2>
+          <p>The "Buy" side of FIXNBUY is a plan for future expansion. These products are not available for purchase yet.</p>
+        </div>
+        <div class="grid grid-3">
+          <div class="card reveal">
+            <div class="icon-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
+            <h3>Electrical Supplies</h3>
+            <p>Switches, sockets and electrical accessories.</p>
+          </div>
+          <div class="card reveal" data-delay="1">
+            <div class="icon-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.7l5.66 5.65a8 8 0 1 1-11.32 0z"/></svg></div>
+            <h3>Plumbing Products</h3>
+            <p>Taps, pipes and plumbing fittings.</p>
+          </div>
+          <div class="card reveal" data-delay="2">
+            <div class="icon-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 8 12 3 3 8v8l9 5 9-5zM3 8l9 5 9-5M12 13v8"/></svg></div>
+            <h3>Home Essentials</h3>
+            <p>Everyday household maintenance products and practical home-use items.</p>
+          </div>
+        </div>
+        <p style="text-align:center;margin-top:32px;"><a class="link-arrow" href="pages/future-products.html">View the future product plans</a></p>
+      </div>
+    </section>
+
+    <!-- ===== 7. MISSION AND VISION ===== -->
+    <section class="section section-dark" id="mission-vision" aria-labelledby="mv-title">
+      <div class="container">
+        <div class="section-head center reveal">
+          <span class="eyebrow">Mission &amp; vision</span>
+          <h2 id="mv-title">Where we are heading</h2>
+        </div>
+        <div class="grid grid-2">
+          <div class="mv-card reveal">
+            <h3>Mission</h3>
+            <p>To simplify everyday household needs through an accessible, convenient, and customer-focused service experience.</p>
+          </div>
+          <div class="mv-card reveal" data-delay="1">
+            <h3>Vision</h3>
+            <p>To develop FIXNBUY into a convenient destination for household service assistance and essential home products.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== 8. CONTACT / GET STARTED ===== -->
+    <section class="section cta-band" id="get-started" aria-labelledby="cta-title">
+      <div class="container reveal">
+        <span class="eyebrow">Get started</span>
+        <h2 id="cta-title">Want to learn more about FIXNBUY?</h2>
+        <p>Read how the service is planned to work, or visit the contact page for general information.</p>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="pages/how-it-works.html">See How It Works</a>
+          <a class="btn btn-outline-dark" href="pages/contact.html">Contact Page</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===== 9. FOOTER (same on every page) ===== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a class="brand" href="index.html" aria-label="FIXNBUY — home">
+            <img src="assets/images/fixnbuy-logo.png" width="96" height="96" loading="lazy" alt="FIXNBUY logo">
+          </a>
+          <p>Home services first, home products next. FIXNBUY aims to make everyday household needs simpler.</p>
+          <p class="footer-tagline">Fix it. Buy it. Done.</p>
+        </div>
+        <div>
+          <h4>Explore</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="pages/services.html">Services</a></li>
+            <li><a href="pages/how-it-works.html">How It Works</a></li>
+            <li><a href="pages/about.html">About Us</a></li>
+            <li><a href="pages/future-products.html">Future Products</a></li>
+            <li><a href="pages/contact.html">Contact</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Current focus</h4>
+          <ul class="footer-links">
+            <li>Electrical service assistance</li>
+            <li>Plumbing service assistance</li>
+            <li>Home maintenance (where supported)</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> FIXNBUY. All rights reserved.</span>
+        <span>Early-stage concept — services and products are being developed.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

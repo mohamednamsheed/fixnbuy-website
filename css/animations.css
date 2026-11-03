@@ -1,0 +1,61 @@
+/* =========================================================
+   FIXNBUY — Animations
+   Lightweight CSS-only motion. All motion is disabled when the
+   visitor prefers reduced motion (see the bottom of this file).
+   ========================================================= */
+
+/* Scroll reveal: elements start hidden only when JS is running (.js class
+   is set on <html> in each page head), so content is never lost without JS. */
+.js .reveal { opacity: 0; transform: translateY(26px); transition: opacity .7s ease, transform .7s ease; }
+.js .reveal.is-visible { opacity: 1; transform: none; }
+.js .reveal[data-delay="1"] { transition-delay: .12s; }
+.js .reveal[data-delay="2"] { transition-delay: .24s; }
+.js .reveal[data-delay="3"] { transition-delay: .36s; }
+
+/* Hero entrance */
+@keyframes rise-in { from { opacity: 0; transform: translateY(22px); } to { opacity: 1; transform: none; } }
+.hero-copy > * { animation: rise-in .8s ease both; }
+.hero-copy > *:nth-child(2) { animation-delay: .1s; }
+.hero-copy > *:nth-child(3) { animation-delay: .2s; }
+.hero-copy > *:nth-child(4) { animation-delay: .3s; }
+.hero-copy > *:nth-child(5) { animation-delay: .4s; }
+
+/* House illustration */
+@keyframes house-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+.house-group { animation: house-float 7s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+
+@keyframes badge-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-8px); } }
+.float-badge { animation: badge-float 5s ease-in-out infinite; }
+.fb-water { animation-delay: -1.6s; }
+.fb-repair { animation-delay: -3.2s; }
+
+/* Electric spark travelling along the wall wiring */
+@keyframes spark-run { to { stroke-dashoffset: -60; } }
+.spark-line { stroke-dasharray: 10 50; animation: spark-run 2.4s linear infinite; }
+
+/* Water flowing through the pipe */
+@keyframes water-run { to { stroke-dashoffset: -40; } }
+.pipe-flow { stroke-dasharray: 8 12; animation: water-run 2s linear infinite; }
+
+/* Window glow */
+@keyframes window-glow { 0%, 100% { opacity: .75; } 50% { opacity: 1; } }
+.window-glow { animation: window-glow 4s ease-in-out infinite; }
+
+/* Pulse ring for step numbers */
+@keyframes ring-pulse { 0% { box-shadow: 0 0 0 0 rgba(57, 211, 83, 0.40); } 100% { box-shadow: 0 0 0 18px rgba(57, 211, 83, 0); } }
+.step-num { animation: ring-pulse 3s ease-out infinite; }
+
+/* Small accent underline on eyebrows */
+.eyebrow::after { content: ""; display: block; width: 36px; height: 3px; margin-top: 8px; background: var(--bright-green); border-radius: 3px; }
+.section-head.center .eyebrow::after { margin-inline: auto; }
+
+/* ---------- Reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation: none !important;
+    transition-duration: .01ms !important;
+    transition-delay: 0s !important;
+  }
+  .js .reveal { opacity: 1; transform: none; }
+}
